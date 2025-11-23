@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing blind_assist_launch.egg-info/PKG-INFO
+writing dependency_links to blind_assist_launch.egg-info/dependency_links.txt
+writing entry points to blind_assist_launch.egg-info/entry_points.txt
+writing requirements to blind_assist_launch.egg-info/requires.txt
+writing top-level names to blind_assist_launch.egg-info/top_level.txt
+reading manifest file 'blind_assist_launch.egg-info/SOURCES.txt'
+writing manifest file 'blind_assist_launch.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages/blind-assist-launch.egg-link (link to .)
+Installing blind_launch script to /home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/blind_assist_launch
+
+Installed /home/fatweeb/blind_assist_ros/build/blind_assist_launch
+running symlink_data
+symbolically linking /home/fatweeb/blind_assist_ros/build/blind_assist_launch/resource/blind_assist_launch -> /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/ament_index/resource_index/packages
+symbolically linking /home/fatweeb/blind_assist_ros/build/blind_assist_launch/package.xml -> /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/blind_assist_launch
+symbolically linking /home/fatweeb/blind_assist_ros/build/blind_assist_launch/launch/blind_assist.launch.py -> /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/blind_assist_launch/launch

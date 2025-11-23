@@ -1,0 +1,27 @@
+running develop
+Removing /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio-feedback.egg-link (link to .)
+running egg_info
+writing ../../build/audio_feedback/audio_feedback.egg-info/PKG-INFO
+writing dependency_links to ../../build/audio_feedback/audio_feedback.egg-info/dependency_links.txt
+writing entry points to ../../build/audio_feedback/audio_feedback.egg-info/entry_points.txt
+writing requirements to ../../build/audio_feedback/audio_feedback.egg-info/requires.txt
+writing top-level names to ../../build/audio_feedback/audio_feedback.egg-info/top_level.txt
+reading manifest file '../../build/audio_feedback/audio_feedback.egg-info/SOURCES.txt'
+writing manifest file '../../build/audio_feedback/audio_feedback.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+creating /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio_feedback
+copying /home/fatweeb/blind_assist_ros/build/audio_feedback/build/lib/audio_feedback/audio.py -> /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio_feedback
+copying /home/fatweeb/blind_assist_ros/build/audio_feedback/build/lib/audio_feedback/__init__.py -> /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio_feedback
+byte-compiling /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio_feedback/audio.py to audio.cpython-310.pyc
+byte-compiling /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio_feedback/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/audio_feedback -> /home/fatweeb/blind_assist_ros/install/audio_feedback/share/ament_index/resource_index/packages
+copying package.xml -> /home/fatweeb/blind_assist_ros/install/audio_feedback/share/audio_feedback
+running install_egg_info
+Copying ../../build/audio_feedback/audio_feedback.egg-info to /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio_feedback-0.0.0-py3.10.egg-info
+running install_scripts
+Installing audio script to /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/audio_feedback
+writing list of installed files to '/home/fatweeb/blind_assist_ros/build/audio_feedback/install.log'

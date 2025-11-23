@@ -1,0 +1,3 @@
+[console_scripts]
+stairs_detector = stairs_detector.stairs_detector:main
+

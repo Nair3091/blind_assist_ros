@@ -1,0 +1,31 @@
+[2.752s] Invoking command in '/home/fatweeb/blind_assist_ros/build/stairs_detector': PS1=(ros_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/stairs_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/fatweeb/blind_assist_ros/build/stairs_detector/build
+[3.299s] running develop
+[3.635s] Removing /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs-detector.egg-link (link to .)
+[3.694s] Invoked command in '/home/fatweeb/blind_assist_ros/build/stairs_detector' returned '0': PS1=(ros_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/stairs_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/fatweeb/blind_assist_ros/build/stairs_detector/build
+[3.697s] Invoking command in '/home/fatweeb/blind_assist_ros/src/stairs_detector': PS1=(ros_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/stairs_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/stairs_detector build --build-base /home/fatweeb/blind_assist_ros/build/stairs_detector/build install --record /home/fatweeb/blind_assist_ros/build/stairs_detector/install.log --single-version-externally-managed install_data --force
+[4.172s] running egg_info
+[4.173s] writing ../../build/stairs_detector/stairs_detector.egg-info/PKG-INFO
+[4.173s] writing dependency_links to ../../build/stairs_detector/stairs_detector.egg-info/dependency_links.txt
+[4.174s] writing entry points to ../../build/stairs_detector/stairs_detector.egg-info/entry_points.txt
+[4.174s] writing requirements to ../../build/stairs_detector/stairs_detector.egg-info/requires.txt
+[4.174s] writing top-level names to ../../build/stairs_detector/stairs_detector.egg-info/top_level.txt
+[4.178s] reading manifest file '../../build/stairs_detector/stairs_detector.egg-info/SOURCES.txt'
+[4.179s] writing manifest file '../../build/stairs_detector/stairs_detector.egg-info/SOURCES.txt'
+[4.180s] running build
+[4.180s] running build_py
+[4.180s] running install
+[4.181s] running install_lib
+[4.182s] creating /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs_detector
+[4.182s] copying /home/fatweeb/blind_assist_ros/build/stairs_detector/build/lib/stairs_detector/stairs_detector.py -> /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs_detector
+[4.183s] copying /home/fatweeb/blind_assist_ros/build/stairs_detector/build/lib/stairs_detector/__init__.py -> /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs_detector
+[4.184s] byte-compiling /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs_detector/stairs_detector.py to stairs_detector.cpython-310.pyc
+[4.185s] byte-compiling /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs_detector/__init__.py to __init__.cpython-310.pyc
+[4.185s] running install_data
+[4.186s] copying resource/stairs_detector -> /home/fatweeb/blind_assist_ros/install/stairs_detector/share/ament_index/resource_index/packages
+[4.186s] copying package.xml -> /home/fatweeb/blind_assist_ros/install/stairs_detector/share/stairs_detector
+[4.187s] running install_egg_info
+[4.189s] Copying ../../build/stairs_detector/stairs_detector.egg-info to /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs_detector-0.0.0-py3.10.egg-info
+[4.190s] running install_scripts
+[4.217s] Installing stairs_detector script to /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/stairs_detector
+[4.218s] writing list of installed files to '/home/fatweeb/blind_assist_ros/build/stairs_detector/install.log'
+[4.281s] Invoked command in '/home/fatweeb/blind_assist_ros/src/stairs_detector' returned '0': PS1=(ros_venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/stairs_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/stairs_detector build --build-base /home/fatweeb/blind_assist_ros/build/stairs_detector/build install --record /home/fatweeb/blind_assist_ros/build/stairs_detector/install.log --single-version-externally-managed install_data --force

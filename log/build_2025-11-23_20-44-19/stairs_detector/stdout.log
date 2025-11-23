@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing stairs_detector.egg-info/PKG-INFO
+writing dependency_links to stairs_detector.egg-info/dependency_links.txt
+writing entry points to stairs_detector.egg-info/entry_points.txt
+writing requirements to stairs_detector.egg-info/requires.txt
+writing top-level names to stairs_detector.egg-info/top_level.txt
+reading manifest file 'stairs_detector.egg-info/SOURCES.txt'
+writing manifest file 'stairs_detector.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages/stairs-detector.egg-link (link to .)
+Installing stairs_detector script to /home/fatweeb/blind_assist_ros/install/stairs_detector/lib/stairs_detector
+
+Installed /home/fatweeb/blind_assist_ros/build/stairs_detector
+running symlink_data
+symbolically linking /home/fatweeb/blind_assist_ros/build/stairs_detector/resource/stairs_detector -> /home/fatweeb/blind_assist_ros/install/stairs_detector/share/ament_index/resource_index/packages
+symbolically linking /home/fatweeb/blind_assist_ros/build/stairs_detector/package.xml -> /home/fatweeb/blind_assist_ros/install/stairs_detector/share/stairs_detector

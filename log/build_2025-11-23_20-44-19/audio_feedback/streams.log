@@ -1,0 +1,19 @@
+[2.649s] Invoking command in '/home/fatweeb/blind_assist_ros/build/audio_feedback': PS1=(venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/audio_feedback/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/fatweeb/blind_assist_ros/build/audio_feedback/build --no-deps symlink_data --force
+[3.029s] running develop
+[3.212s] running egg_info
+[3.213s] writing audio_feedback.egg-info/PKG-INFO
+[3.213s] writing dependency_links to audio_feedback.egg-info/dependency_links.txt
+[3.213s] writing entry points to audio_feedback.egg-info/entry_points.txt
+[3.214s] writing requirements to audio_feedback.egg-info/requires.txt
+[3.215s] writing top-level names to audio_feedback.egg-info/top_level.txt
+[3.216s] reading manifest file 'audio_feedback.egg-info/SOURCES.txt'
+[3.216s] writing manifest file 'audio_feedback.egg-info/SOURCES.txt'
+[3.218s] running build_ext
+[3.218s] Creating /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio-feedback.egg-link (link to .)
+[3.219s] Installing audio script to /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/audio_feedback
+[3.219s] 
+[3.219s] Installed /home/fatweeb/blind_assist_ros/build/audio_feedback
+[3.220s] running symlink_data
+[3.220s] symbolically linking /home/fatweeb/blind_assist_ros/build/audio_feedback/resource/audio_feedback -> /home/fatweeb/blind_assist_ros/install/audio_feedback/share/ament_index/resource_index/packages
+[3.220s] symbolically linking /home/fatweeb/blind_assist_ros/build/audio_feedback/package.xml -> /home/fatweeb/blind_assist_ros/install/audio_feedback/share/audio_feedback
+[3.262s] Invoked command in '/home/fatweeb/blind_assist_ros/build/audio_feedback' returned '0': PS1=(venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/audio_feedback/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/fatweeb/blind_assist_ros/build/audio_feedback/build --no-deps symlink_data --force

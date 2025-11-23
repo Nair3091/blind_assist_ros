@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/stairs_detector/stairs_detector.egg-info/PKG-INFO
+../../build/stairs_detector/stairs_detector.egg-info/SOURCES.txt
+../../build/stairs_detector/stairs_detector.egg-info/dependency_links.txt
+../../build/stairs_detector/stairs_detector.egg-info/entry_points.txt
+../../build/stairs_detector/stairs_detector.egg-info/requires.txt
+../../build/stairs_detector/stairs_detector.egg-info/top_level.txt
+../../build/stairs_detector/stairs_detector.egg-info/zip-safe
+resource/stairs_detector
+stairs_detector/__init__.py
+stairs_detector/stairs_detector.py
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py

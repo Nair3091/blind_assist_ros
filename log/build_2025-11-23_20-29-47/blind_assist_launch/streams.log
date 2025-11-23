@@ -1,0 +1,36 @@
+[1.162s] Invoking command in '/home/fatweeb/blind_assist_ros/src/blind_assist_launch': AMENT_PREFIX_PATH=/home/fatweeb/blind_assist_ros/install/stairs_detector:/home/fatweeb/blind_assist_ros/install/object_detector:/home/fatweeb/blind_assist_ros/install/camera_node:/home/fatweeb/blind_assist_ros/install/audio_feedback:/home/fatweeb/blind_assist_ros/install/blind_assist_launch:/opt/ros/humble PYTHONPATH=/home/fatweeb/blind_assist_ros/build/blind_assist_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/object_detector/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/camera_node/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/blind_assist_launch build --build-base /home/fatweeb/blind_assist_ros/build/blind_assist_launch/build install --record /home/fatweeb/blind_assist_ros/build/blind_assist_launch/install.log --single-version-externally-managed install_data
+[1.588s] running egg_info
+[1.589s] creating ../../build/blind_assist_launch/blind_assist_launch.egg-info
+[1.589s] writing ../../build/blind_assist_launch/blind_assist_launch.egg-info/PKG-INFO
+[1.590s] writing dependency_links to ../../build/blind_assist_launch/blind_assist_launch.egg-info/dependency_links.txt
+[1.590s] writing entry points to ../../build/blind_assist_launch/blind_assist_launch.egg-info/entry_points.txt
+[1.591s] writing requirements to ../../build/blind_assist_launch/blind_assist_launch.egg-info/requires.txt
+[1.591s] writing top-level names to ../../build/blind_assist_launch/blind_assist_launch.egg-info/top_level.txt
+[1.591s] writing manifest file '../../build/blind_assist_launch/blind_assist_launch.egg-info/SOURCES.txt'
+[1.594s] reading manifest file '../../build/blind_assist_launch/blind_assist_launch.egg-info/SOURCES.txt'
+[1.596s] writing manifest file '../../build/blind_assist_launch/blind_assist_launch.egg-info/SOURCES.txt'
+[1.596s] running build
+[1.596s] running build_py
+[1.596s] creating /home/fatweeb/blind_assist_ros/build/blind_assist_launch/build
+[1.596s] creating /home/fatweeb/blind_assist_ros/build/blind_assist_launch/build/lib
+[1.596s] creating /home/fatweeb/blind_assist_ros/build/blind_assist_launch/build/lib/blind_assist_launch
+[1.597s] copying blind_assist_launch/__init__.py -> /home/fatweeb/blind_assist_ros/build/blind_assist_launch/build/lib/blind_assist_launch
+[1.597s] running install
+[1.597s] running install_lib
+[1.599s] creating /home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages/blind_assist_launch
+[1.599s] copying /home/fatweeb/blind_assist_ros/build/blind_assist_launch/build/lib/blind_assist_launch/__init__.py -> /home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages/blind_assist_launch
+[1.600s] byte-compiling /home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages/blind_assist_launch/__init__.py to __init__.cpython-310.pyc
+[1.600s] running install_data
+[1.601s] creating /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/ament_index
+[1.601s] creating /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/ament_index/resource_index
+[1.601s] creating /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/ament_index/resource_index/packages
+[1.601s] copying resource/blind_assist_launch -> /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/ament_index/resource_index/packages
+[1.601s] copying package.xml -> /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/blind_assist_launch
+[1.601s] creating /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/blind_assist_launch/launch
+[1.602s] copying launch/blind_assist.launch.py -> /home/fatweeb/blind_assist_ros/install/blind_assist_launch/share/blind_assist_launch/launch
+[1.604s] running install_egg_info
+[1.608s] Copying ../../build/blind_assist_launch/blind_assist_launch.egg-info to /home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages/blind_assist_launch-0.0.0-py3.10.egg-info
+[1.610s] running install_scripts
+[1.652s] Installing blind_launch script to /home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/blind_assist_launch
+[1.652s] writing list of installed files to '/home/fatweeb/blind_assist_ros/build/blind_assist_launch/install.log'
+[1.693s] Invoked command in '/home/fatweeb/blind_assist_ros/src/blind_assist_launch' returned '0': AMENT_PREFIX_PATH=/home/fatweeb/blind_assist_ros/install/stairs_detector:/home/fatweeb/blind_assist_ros/install/object_detector:/home/fatweeb/blind_assist_ros/install/camera_node:/home/fatweeb/blind_assist_ros/install/audio_feedback:/home/fatweeb/blind_assist_ros/install/blind_assist_launch:/opt/ros/humble PYTHONPATH=/home/fatweeb/blind_assist_ros/build/blind_assist_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/stairs_detector/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/object_detector/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/camera_node/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages:/home/fatweeb/blind_assist_ros/install/blind_assist_launch/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/blind_assist_launch build --build-base /home/fatweeb/blind_assist_ros/build/blind_assist_launch/build install --record /home/fatweeb/blind_assist_ros/build/blind_assist_launch/install.log --single-version-externally-managed install_data

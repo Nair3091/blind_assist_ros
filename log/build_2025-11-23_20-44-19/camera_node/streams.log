@@ -1,0 +1,19 @@
+[2.591s] Invoking command in '/home/fatweeb/blind_assist_ros/build/camera_node': PS1=(venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/camera_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/camera_node/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/fatweeb/blind_assist_ros/build/camera_node/build --no-deps symlink_data --force
+[2.988s] running develop
+[3.182s] running egg_info
+[3.183s] writing camera_node.egg-info/PKG-INFO
+[3.183s] writing dependency_links to camera_node.egg-info/dependency_links.txt
+[3.183s] writing entry points to camera_node.egg-info/entry_points.txt
+[3.183s] writing requirements to camera_node.egg-info/requires.txt
+[3.183s] writing top-level names to camera_node.egg-info/top_level.txt
+[3.185s] reading manifest file 'camera_node.egg-info/SOURCES.txt'
+[3.186s] writing manifest file 'camera_node.egg-info/SOURCES.txt'
+[3.188s] running build_ext
+[3.188s] Creating /home/fatweeb/blind_assist_ros/install/camera_node/lib/python3.10/site-packages/camera-node.egg-link (link to .)
+[3.189s] Installing camera script to /home/fatweeb/blind_assist_ros/install/camera_node/lib/camera_node
+[3.189s] 
+[3.189s] Installed /home/fatweeb/blind_assist_ros/build/camera_node
+[3.189s] running symlink_data
+[3.189s] symbolically linking /home/fatweeb/blind_assist_ros/build/camera_node/resource/camera_node -> /home/fatweeb/blind_assist_ros/install/camera_node/share/ament_index/resource_index/packages
+[3.190s] symbolically linking /home/fatweeb/blind_assist_ros/build/camera_node/package.xml -> /home/fatweeb/blind_assist_ros/install/camera_node/share/camera_node
+[3.232s] Invoked command in '/home/fatweeb/blind_assist_ros/build/camera_node' returned '0': PS1=(venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/camera_node/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/camera_node/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/fatweeb/blind_assist_ros/build/camera_node/build --no-deps symlink_data --force

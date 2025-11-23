@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing audio_feedback.egg-info/PKG-INFO
+writing dependency_links to audio_feedback.egg-info/dependency_links.txt
+writing entry points to audio_feedback.egg-info/entry_points.txt
+writing requirements to audio_feedback.egg-info/requires.txt
+writing top-level names to audio_feedback.egg-info/top_level.txt
+reading manifest file 'audio_feedback.egg-info/SOURCES.txt'
+writing manifest file 'audio_feedback.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/python3.10/site-packages/audio-feedback.egg-link (link to .)
+Installing audio script to /home/fatweeb/blind_assist_ros/install/audio_feedback/lib/audio_feedback
+
+Installed /home/fatweeb/blind_assist_ros/build/audio_feedback
+running symlink_data
+symbolically linking /home/fatweeb/blind_assist_ros/build/audio_feedback/resource/audio_feedback -> /home/fatweeb/blind_assist_ros/install/audio_feedback/share/ament_index/resource_index/packages
+symbolically linking /home/fatweeb/blind_assist_ros/build/audio_feedback/package.xml -> /home/fatweeb/blind_assist_ros/install/audio_feedback/share/audio_feedback

@@ -1,0 +1,15 @@
+[2.549s] Invoking command in '/home/fatweeb/blind_assist_ros/build/my-test-package': PS1=(venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/my-test-package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/my-test-package/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/fatweeb/blind_assist_ros/build/my-test-package/build --no-deps
+[2.940s] running develop
+[3.124s] running egg_info
+[3.124s] creating my_test_package.egg-info
+[3.124s] writing my_test_package.egg-info/PKG-INFO
+[3.125s] writing dependency_links to my_test_package.egg-info/dependency_links.txt
+[3.125s] writing top-level names to my_test_package.egg-info/top_level.txt
+[3.125s] writing manifest file 'my_test_package.egg-info/SOURCES.txt'
+[3.126s] reading manifest file 'my_test_package.egg-info/SOURCES.txt'
+[3.126s] writing manifest file 'my_test_package.egg-info/SOURCES.txt'
+[3.128s] running build_ext
+[3.129s] Creating /home/fatweeb/blind_assist_ros/install/my-test-package/lib/python3.10/site-packages/my-test-package.egg-link (link to .)
+[3.130s] 
+[3.130s] Installed /home/fatweeb/blind_assist_ros/build/my-test-package
+[3.168s] Invoked command in '/home/fatweeb/blind_assist_ros/build/my-test-package' returned '0': PS1=(venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/fatweeb/blind_assist_ros/build/my-test-package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fatweeb/blind_assist_ros/install/my-test-package/lib/python3.10/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(venv) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/fatweeb/blind_assist_ros/build/my-test-package/build --no-deps

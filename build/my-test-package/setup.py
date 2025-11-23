@@ -1,0 +1,1 @@
+/home/fatweeb/blind_assist_ros/venv/lib/python3.10/site-packages/pkg_resources/tests/data/my-test-package-source/setup.py

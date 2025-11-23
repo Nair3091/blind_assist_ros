@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd"
+            schematypens="http://www.w3.org/2001/XMLSchema"?>
+
+<package format="3">
+  <name>blind_assist_launch</name>
+  <version>0.0.0</version>
+  <description>Launch package for the blind assist system</description>
+
+  <maintainer email="dhruv14nair@gmail.com">fatweeb</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- Required for Python-based launch files -->
+  <depend>rclpy</depend>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+
+  <!-- Dependencies on the packages we will launch -->
+  <exec_depend>camera_node</exec_depend>
+  <exec_depend>stairs_detector</exec_depend>
+  <exec_depend>object_detector</exec_depend>
+  <exec_depend>audio_feedback</exec_depend>
+
+  <!-- Test dependencies (optional) -->
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
+

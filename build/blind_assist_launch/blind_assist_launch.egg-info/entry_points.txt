@@ -1,0 +1,3 @@
+[console_scripts]
+blind_launch = blind_assist_launch.blind_assist:generate_launch_description
+
